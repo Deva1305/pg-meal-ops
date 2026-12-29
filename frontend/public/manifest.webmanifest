@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Velicham PG Management",
+  "short_name": "Velicham PG",
+  "description": "PG meal, sample food, delivery, and resident operations.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f7fb",
+  "theme_color": "#6755d2",
+  "icons": [
+    {
+      "src": "/favicon-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

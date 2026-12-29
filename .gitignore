@@ -1,0 +1,31 @@
+# Local configuration and secrets
+**/.env
+**/.env.*
+!backend/.env.example
+!frontend/.env.example
+
+# Python virtual environments and generated files
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Node dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+
+# Runtime logs and local data exports
+*.log
+*.sql.gz
+*.dump
+*.bak
+
+# Local machine shortcuts and operating-system files
+*.lnk
+*.url
+.DS_Store
+Thumbs.db
